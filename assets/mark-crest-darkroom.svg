@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" width="260" height="88" fill="none" role="img" aria-label="Happy Trails Studio">
   <rect x="3" y="4" width="254" height="80" rx="6" fill="#121716" stroke="#ECF2EE" stroke-width="1.8"/>
   <path d="M4 10 C4 7, 6 5, 9 5 L251 5 C254 5, 256 7, 256 10 L256 46 L4 46 Z" fill="#3B3118"/>
-  <circle cx="218" cy="20" r="6" fill="#F5A623"/>
+  <path d="M223.6 22.2A6.08 6.08 0 0 1 215.8 14.4A6.2 6.2 0 1 0 223.6 22.2Z" fill="#F5A623"/>
   <polygon points="18,46 46,13 46,46" fill="#00E5C3"/>
   <polygon points="46,13 63,33 48,46 46,46" fill="#008F7A"/>
   <polygon points="55,46 82,21 82,46" fill="#5EEAD4"/>
