@@ -11,7 +11,9 @@
   />
 </picture>
 
-Independent creative-engineering workshop and spatial tooling foundry by Jacob — a 10-year GIS veteran and lifelong outdoor recreationist (backcountry travel, open-ocean travel, mountain biking), staying as technical as the work demands.
+Spatial tooling foundry, creative-engineering and custom cartography studio.
+
+Lifelong student of the outdoors. Lover of wild places and going down hills.
 
 Standalone spatial, cartographic, and terrain utilities will be published here as discrete packages as they graduate.
 
